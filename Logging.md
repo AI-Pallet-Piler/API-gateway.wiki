@@ -2,6 +2,8 @@
 
 Summary:
 - Custom `JsonFormatter` generates JSON objects containing `timestamp`, `level`, `logger`, `module`, `line`, `message`.
+- `RotatingFileHandler` is used to bound file size (default 10 MB) and rotate backups.
+- Use named loggers (e.g. `api_gateway`, `gateway_endpoints`) and attach handlers per logger.
 - Logs written to rotating files (default 10 MB) placed in `logs/`.
 
 Notes & best practices:
