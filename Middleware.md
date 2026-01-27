@@ -7,3 +7,5 @@ Behavior:
 Implementation notes:
 - Accessing response body reliably may require reading streaming responses or buffering; avoid relying on `response.body` for large/streamed responses.
 - Keep middleware fast and non-blocking; prefer logging metadata, not full payloads, in synchronous handlers.
+- Avoid reading full response bodies in middleware for large/streamed responses.
+- Keep middleware non-blocking and minimal.
