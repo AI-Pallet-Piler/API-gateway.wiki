@@ -12,5 +12,3 @@ Quick links:
 - `Endpoints`
 - `Development`
 - `Troubleshooting`
-
-# a
